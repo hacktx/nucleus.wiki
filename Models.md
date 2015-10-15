@@ -139,4 +139,8 @@ ExampleMutator::update($id)
   ->setName($name)
   ->save();
 ```
-This will allow us to update the pre-existing object with ID = `$id`. Like the create method, it still verifies all required fields are set before saving out. To delete, we just run `ExampleMutator::delete($id)`.
+This will allow us to update the pre-existing object with ID = `$id`. Like the create method, it still verifies all required fields are set before saving out. To delete, we just run 
+```hack
+ExampleMutator::delete($id);
+```
+Just like with the read-only model, there is a place at the bottom of the class to add your own custom methods which will be carried across re-generations.
