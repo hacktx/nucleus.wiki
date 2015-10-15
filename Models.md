@@ -2,7 +2,7 @@
 Models are the basic representation of interactions with the database. There are two types of models, a read-only model and a write-only model, which are both dynamically generated from a model schema. 
 
 ## Anatomy of a Model Schema
-All model schemas are located in [`models/schema/`](https://github.com/hacktx/nucleus/tree/master/models) and extend the [ModelSchema](https://github.com/hacktx/nucleus/blob/master/lib/ModelSchema.php) interface. Here's an example schema:
+All model schemas are located in [`models/schema/`](https://github.com/hacktx/nucleus/tree/master/models/schema) and extend the [ModelSchema](https://github.com/hacktx/nucleus/blob/master/lib/ModelSchema.php) interface. Here's an example schema:
 ```hack
 <?hh // strict
 
