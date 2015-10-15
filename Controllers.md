@@ -48,7 +48,7 @@ public static function getConfig(): ControllerConfig {
 Here we are building a configuration object for this controller. This can specify things like the `title` displayed or the required user state or roles that the current user must possess to access the methods of this controller. You can find more information about the ControllerConfig [here](https://github.com/hacktx/nucleus/blob/master/lib/ControllerConfig.php).
 
 ### get() / post()
-```
+```hack
 public static function get(): XHPRoot {
   return
     <nucleus:example />;
