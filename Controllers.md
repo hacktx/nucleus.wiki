@@ -36,7 +36,7 @@ public static function getPath(): string {
   return '/example';
 }
 ```
-Here we are specifying the path we want our controller to exist on. When we run the build tool, the will be used to dispatch the request here.
+Here we are specifying the path we want our controller to exist on. For this example, when we run the build tool, the generated URI map will specify to dispatch all requests on `/example` to `ExampleController`.
 
 ### getConfig()
 ```hack
