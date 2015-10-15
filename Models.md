@@ -72,3 +72,5 @@ final class Example {
 }
 ```
 To generate the object, we only have to call `Example::load($id)`, and it will go out to the database and populate our object for us. Here, `id` is whatever we specified our ID Field to be in the schema. In the event we need to add additional methods to the model, we can do so between the two comments at the bottom of the class, and it will be carried over across re-generations of the file.
+
+## Write-Only Models (Mutators)
