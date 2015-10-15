@@ -1,6 +1,6 @@
 # Controllers
 
-A Controller in Nucleus is the core of the logic for a request. They use [[Models|Models]] to interact with the database, and finish by generating a [[View|Views]]. Everyone controller must extend [BaseController](https://github.com/hacktx/nucleus/blob/master/lib/BaseController.php) to be built into the URI Map.
+A Controller in Nucleus is the core of the logic for a request. They use [[Models|Models]] to interact with the database, and finish by generating a [[View|Views]]. Every controller must extend [BaseController](https://github.com/hacktx/nucleus/blob/master/lib/BaseController.php) to be built into the URI Map.
 
 ## Anatomy of a Controller
 Here's an example controller:
@@ -59,4 +59,4 @@ public static function post(): void {
   Route::redirect(FrontpageController::getPath());
 }
 ```
-Here are our action methods. By specifying a `get` method, we are saying this controller can handle HTTP get requests on the path this controller lives on. Here, our `get` function is returning an XHP object. This will get inserted into the page template and rendered out at HTMP. The `post` function is returning void; this means that it will not send a response back to the user. Alternatively, an action method can also return a `Map` or `Vector`, which gets rendered out as JSON
+Here are our action methods. By specifying a `get` method, we are saying this controller can handle HTTP get requests on the path this controller lives on. Here, our `get` function is returning an XHP object. This will get inserted into the page template and rendered out at HTML. The `post` function is returning void; this means that it will not send a response back to the user. Alternatively, an action method can also return a `Map` or `Vector`, which gets rendered out as JSON
