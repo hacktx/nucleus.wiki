@@ -29,4 +29,4 @@ For your this example, change `nucleus.example.com` with whatever domain you're 
 Nucleus is backed by [MySQL](https://www.mysql.com/). The schema can be found [here](https://github.com/hacktx/nucleus-vagrant/blob/master/provision/config/schema.sql).
 
 ## Setup NPM / Gulp
-Nucleus' frontend is built with [gulp](http://gulpjs.com/) with dependencies from `npm`. You can install Node.js by following the instructions on [their website](https://nodejs.org/). Once installed, install gulp globally by running `npm install -g gulp`. Once installed successfully, in the root of the project folder, run `npm install`. This will download all the frontend dependencies. You can then build the frontend by running `gulp build`.
+Nucleus' frontend is built with [gulp](http://gulpjs.com/) with dependencies from `npm`. You can install Node.js by following the instructions on [their website](https://nodejs.org/). Once installed, install gulp globally by running `npm install -g gulp`.
