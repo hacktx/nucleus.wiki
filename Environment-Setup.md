@@ -10,7 +10,7 @@ Nucleus runs on Hack, which requires [HHVM](http://hhvm.com/). To install HHVM, 
 ## Setup Nginx
 All Nucleus requests route through app.php in the root of the project, with static resources being pulled from the public folder.
 This requires a custom Nginx rule. Here is an example:
-```
+```nginx
 server {
   listen 80;
 
