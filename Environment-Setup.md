@@ -27,7 +27,7 @@ server {
 Note the `include hhvm.conf;`. The HHVM install should have created this file in `/etc/nginx` on installation.
 If not, [these](http://fideloper.com/hhvm-nginx-laravel) are good instructions on how to configure nginx to use HHVM. 
 
-For your this example, change `nucleus.example.com` with whatever domain you're going to use to run Nucleus.
+For this example configuration, you would need to change `nucleus.example.com` with whatever domain you're going to use to run Nucleus.
 
 ## Setup MySQL
 Nucleus is backed by [MySQL](https://www.mysql.com/). The schema can be found [here](https://github.com/hacktx/nucleus-vagrant/blob/master/provision/config/schema.sql).
