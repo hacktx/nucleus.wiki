@@ -1,4 +1,8 @@
-# Environment Setup
+# Vagrant
+We have pre-configured a Vagrant configuration to aid in environment setup for development. You can find it, as well as instructions for usage, [here](https://github.com/hacktx/nucleus-vagrant).
+
+# Manual Configuration
+For development, the recommended setup is Vagrant. Follow the instructions above.
 
 ## Setup HHVM
 Nucleus runs on Hack, which requires [HHVM](http://hhvm.com/). To install HHVM, follow the instructions [on their website](http://docs.hhvm.com/manual/en/install-intro.install.php).
