@@ -13,7 +13,9 @@ class ExampleController extends BaseController {
 
   public static function getConfig(): ControllerConfig {
     return (new ControllerConfig())
-      ->setUserState(Vector {UserState::Pending});
+      ->addCheck(function(): bool {
+        return true;
+      });
   }
 
   public static function get(): XHPRoot {
@@ -42,10 +44,12 @@ Here we are specifying the path we want our controller to exist on. For this exa
 ```hack
 public static function getConfig(): ControllerConfig {
   return (new ControllerConfig())
-    ->setUserState(Vector {UserState::Pending});
+    ->addCheck(function(): bool {
+      return true;
+    });
 }
 ```
-Here we are building a configuration object for this controller. This can specify things like the `title` displayed or the required user state or roles that the current user must possess to access the methods of this controller. You can find more information about the ControllerConfig [here](https://github.com/hacktx/nucleus/blob/master/lib/ControllerConfig.php).
+Here we are building a configuration object for this controller. This can specify things like the `title` displayed, or we can add custom checks which must evaluate to `true` to display this page. There are pre-configured checks available in [Auth.php](/lib/Auth.php). You can find more information about the ControllerConfig [here](https://github.com/hacktx/nucleus/blob/master/lib/ControllerConfig.php).
 
 ### get() / post()
 ```hack
