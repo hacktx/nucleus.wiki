@@ -49,7 +49,7 @@ public static function getConfig(): ControllerConfig {
     });
 }
 ```
-Here we are building a configuration object for this controller. This can specify things like the `title` displayed, or we can add custom checks which must evaluate to `true` to display this page. There are pre-configured checks available in [Auth.php](/lib/Auth.php). You can find more information about the ControllerConfig [here](https://github.com/hacktx/nucleus/blob/master/lib/ControllerConfig.php).
+Here we are building a configuration object for this controller. This can specify things like the `title` displayed, or we can add custom checks which must evaluate to `true` to display this page. There are pre-configured checks available in [Auth.php](https://github.com/hacktx/nucleus/blob/master/lib/Auth.php). You can find more information about the ControllerConfig [here](https://github.com/hacktx/nucleus/blob/master/lib/ControllerConfig.php).
 
 ### get() / post()
 ```hack
