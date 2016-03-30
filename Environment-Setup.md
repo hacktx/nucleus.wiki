@@ -4,6 +4,9 @@ We have pre-configured a Vagrant configuration to aid in environment setup for d
 # Manual Configuration
 For development, the recommended setup is Vagrant. Follow the instructions above.
 
+## Memory Requirements
+On a 512MB VPS instance hosted with a popular cloud provider, running `composer install` failed after the system ran out of memory.  A 1GB or higher instance is required.
+
 ## Setup HHVM
 Nucleus runs on Hack, which requires [HHVM](http://hhvm.com/). To install HHVM, follow the instructions [on their website](http://docs.hhvm.com/manual/en/install-intro.install.php).
 
